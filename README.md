@@ -1,2 +1,2 @@
-# Gest-oBolos
+# GestaoBolos
 Gestão de vendas e gerenciamento de finanças
